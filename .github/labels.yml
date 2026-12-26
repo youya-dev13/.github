@@ -1,39 +1,39 @@
 - name: type:bug
-  color: d73a4a
+  color: "d73a4a"
   description: 期待どおりに動かない
 - name: type:feature
-  color: 0e8a16
+  color: "0e8a16"
   description: 新しい機能・できることを増やす
 - name: type:task
-  color: 1d76db
+  color: "1d76db"
   description: 作業・調査・設定
 - name: type:docs
-  color: 0075ca
+  color: "0075ca"
   description: ドキュメントの追加や修正
 - name: type:chore
-  color: cfd3d7
+  color: "cfd3d7"
   description: 依存更新・リファクタ・CI など
 - name: priority:high
-  color: b60205
+  color: "b60205"
   description: 今週中に片付けたい
 - name: priority:medium
-  color: fbca04
+  color: "fbca04"
   description: 次に手を付ける候補
 - name: priority:low
-  color: c5def5
+  color: "c5def5"
   description: いつかやる
 - name: status:ready
-  color: 0e8a16
+  color: "0e8a16"
   description: すぐ着手できる
 - name: status:in-progress
-  color: 5319e7
+  color: "5319e7"
   description: 作業中
 - name: status:blocked
   color: "000000"
   description: 何かを待っていて進められない
 - name: status:needs-info
-  color: d876e3
+  color: "d876e3"
   description: 情報が足りない
 - name: agent:ok
-  color: 7057ff
+  color: "7057ff"
   description: AIエージェントに任せてよい
