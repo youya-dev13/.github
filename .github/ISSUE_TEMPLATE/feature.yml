@@ -1,0 +1,42 @@
+name: 機能追加（feature）
+description: 新しい機能や、できることを増やす提案
+labels: ["type:feature", "priority:medium"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景
+      description: なぜ必要か、何に困っているか。
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: できるようになること
+      placeholder: 〇〇のとき、△△できるようにする
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: やること
+      value: |
+        - [ ]
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 確かめられる形で書く。
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: やらないこと（任意）
+  - type: textarea
+    id: agent
+    attributes:
+      label: AIエージェントへのメモ（任意）
+      description: 触ってよい範囲、確かめ方、やらないこと、迷ったときの扱い。

@@ -1,0 +1,34 @@
+name: 作業（task）
+description: 調査・設定・ドキュメントなど、機能でも不具合でもない作業
+labels: ["type:task", "priority:medium"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景
+    validations:
+      required: true
+  - type: textarea
+    id: todo
+    attributes:
+      label: やること
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 終わったら何が残るか（ファイル、設定、調査メモなど）。
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: 参考リンク（任意）
+  - type: textarea
+    id: agent
+    attributes:
+      label: AIエージェントへのメモ（任意）
+      description: 触ってよい範囲、確かめ方、やらないこと、迷ったときの扱い。

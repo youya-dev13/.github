@@ -1,0 +1,52 @@
+name: 不具合（bug）
+description: 期待どおりに動かないことを報告する
+labels: ["type:bug", "priority:medium"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 何が起きているか
+      description: 1〜3行で。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |
+        1. アプリを起動する
+        2. 〇〇を押す
+        3. 落ちる
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動き
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動き
+      description: エラーメッセージ、ログ、スクリーンショットがあれば貼る。
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 環境
+      placeholder: macOS 15 / iPhone 16 / v1.2.0 など
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      value: |
+        - [ ] 再現手順で問題が起きない
+    validations:
+      required: true
+  - type: textarea
+    id: agent
+    attributes:
+      label: AIエージェントへのメモ（任意）
+      description: 触ってよい範囲、確かめ方、やらないこと、迷ったときの扱い。
